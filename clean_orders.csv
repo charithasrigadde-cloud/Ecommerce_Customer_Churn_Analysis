@@ -1,0 +1,8 @@
+order_id,customer_id,order_date,category,amount,delivery_days,order_status
+ORD101,C001,2026-06-15,Electronics,12000,3,Valid Sale
+ORD102,C002,2026-07-10,Fashion,2500,4,Valid Sale
+ORD103,C001,2026-08-20,Groceries,1800,2,Valid Sale
+ORD104,C003,2026-08-25,Electronics,15000,8,Valid Sale
+ORD106,C005,2026-11-18,Groceries,2200,2,Valid Sale
+ORD107,C001,2026-11-28,Fashion,3500,3,Valid Sale
+ORD108,C002,2026-12-01,Electronics,8500,2,Valid Sale
